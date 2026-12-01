@@ -142,6 +142,14 @@
   .pq-vida p{margin-top:6px;font-size:14px;color:#1b365d}
   .pq-pie{margin-top:18px;background:#0b3d7a;color:#fff;border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
   @media(max-width:700px){.pq-pasos,.pq-vent{grid-template-columns:1fr}.pq-head h2{font-size:25px}.pq-vida h3{font-size:19px}.pq-vida{flex-direction:column;text-align:center}.preg button{min-width:0;width:100%}}
+  .usos{margin:34px auto 10px}
+  .usos h2{font-size:28px;font-weight:800;color:var(--tinta)}.usos .sub{color:var(--gris);font-size:14px;margin:4px 0 18px}
+  .usos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,300px));gap:18px}
+  .uso{background:#fff;border:2px solid var(--azul);border-radius:14px;overflow:hidden;box-shadow:0 3px 13px rgba(15,36,64,.12)}
+  .uso img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+  .uso div{padding:12px 14px 14px}.uso b{font-size:17px;color:var(--azul)}.uso span{display:block;font-size:13px;color:var(--gris);margin-top:3px}
+  .uso.pide{display:flex;align-items:center;justify-content:center;text-align:center;background:#eef5ff;border-style:dashed}
+  .uso.pide div{padding:24px 18px}.uso.pide a{display:inline-block;margin-top:12px;background:var(--verde);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:12px;font-size:14px}
   .cta{text-align:center;margin:10px 0 6px}
   .cta a{background:var(--verde);color:#fff;text-decoration:none;padding:13px 22px;border-radius:12px;font-weight:800;font-size:15px;display:inline-block}
 </style>
@@ -150,7 +158,7 @@
 <header>
   <div class="wrap top">
     <a href="#" class="brand"><img src="images/logo.jpg" alt="Smart Empaques · Empaque inteligente"></a>
-    <nav><a href="#" onclick="abrirFlyer('modalBen');return false">Beneficios</a><a href="#" onclick="abrirGuias();return false">📦 Guías</a><a href="#" onclick="abrirFlyer('modalApl');return false">Aplicaciones</a><a href="#catalogo">Catálogo</a><a href="#contacto">Contacto</a><a href="autorizar.html">Autorizaciones</a></nav>
+    <nav><a href="#" onclick="abrirFlyer('modalBen');return false">Beneficios</a><a href="#" onclick="abrirGuias();return false">📦 Guías</a><a href="#" onclick="abrirFlyer('modalApl');return false">Aplicaciones</a><a href="#catalogo">Catálogo</a><a href="#usos">Usos</a><a href="#contacto">Contacto</a><a href="autorizar.html">Autorizaciones</a></nav>
   </div>
 </header>
 
@@ -183,6 +191,15 @@
   <div class="nota">Pedido mínimo 100 unidades por referencia y color. La mayoría de referencias están disponibles en blanco y transparente.</div>
   <div class="cta"><a id="wa" href="#" target="_blank" rel="noopener">💬 Hablar con un representante de ventas</a></div>
 </main>
+
+<section class="wrap usos" id="usos">
+  <h2>Usos de nuestros envases</h2>
+  <p class="sub">Así llegan a la mesa los productos de nuestros clientes.</p>
+  <div class="usos-grid">
+    <div class="uso"><img src="images/uso-panal-miel.jpg" alt="Miel en panal de abejas Samaná en tarrina rectangular con tapa transparente" loading="lazy"><div><b>Miel en panal</b><span>Tarrina rectangular con tapa hermética · Samaná</span></div></div>
+    <div class="uso pide"><div><b>¿Tu producto va en nuestros envases?</b><span>Mándanos tu foto y la ponemos aquí.</span><a href="https://wa.me/573124124034?text=Hola%2C%20quiero%20enviarles%20la%20foto%20de%20mi%20producto%20en%20sus%20envases" target="_blank" rel="noopener">💬 Enviar mi foto por WhatsApp</a></div></div>
+  </div>
+</section>
 
 <div class="modal" id="modal"><div class="mbox">
   <h2>Fichas técnicas y planos de etiquetas</h2>
