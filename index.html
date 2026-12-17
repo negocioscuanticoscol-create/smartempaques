@@ -116,6 +116,35 @@
   .aviso .rev{margin-left:8px;border:0;background:#0b5cab;color:#fff;border-radius:8px;padding:6px 12px;font-weight:700;font-size:13px;cursor:pointer}
   .infog_no{display:block;width:100%;max-width:760px;height:auto;margin:22px auto 0;border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.35);background:#fff}
   .banner{padding:34px 0 38px}
+  .mfila{display:flex;align-items:center;justify-content:center;gap:22px;width:min(96vw,1480px);margin-left:calc(50% - min(48vw,740px))}
+  .mcentro .preg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:990px;margin-left:auto;margin-right:auto}
+  .mcentro .preg button{min-width:0;width:100%;padding:18px 12px;font-size:18px;line-height:1.2}
+  .mcentro .preg button:only-child{grid-column:2}
+  .mcentro .preg button span{white-space:nowrap;font-size:17px}
+  .masc[hidden]{display:block;visibility:hidden}
+  @media(max-width:900px){.mcentro .preg{grid-template-columns:1fr 1fr}.mcentro .preg button:only-child,.mcentro .preg button:nth-child(3){grid-column:1/-1}}
+  @media(max-width:900px){.mcentro .preg button span{white-space:normal}}
+  @media(max-width:560px){.mcentro .preg{grid-template-columns:1fr}}
+  .mcentro{flex:1 1 0;min-width:0;max-width:1010px}
+  .masc{flex:none;width:190px;padding:0;border:3px solid #fff;border-radius:16px;overflow:hidden;background:#fff;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35);font-family:inherit;transition:.15s}
+  .masc:hover{transform:translateY(-3px) rotate(-1deg)}
+  .masc img{display:block;width:100%;height:auto}
+  .masc span{display:block;padding:6px 4px;font-size:12px;font-weight:800;color:#0b5cab}
+  @media(max-width:1320px){.mfila{flex-wrap:wrap;width:auto;margin-left:0}.mcentro{order:1;flex:1 1 100%}.masc{order:2;width:150px;margin-top:18px}.masc[hidden]{display:none}}
+  .cal{padding:20px 20px 22px;background:#f4f7fb}
+  .cal h2{font-size:28px;font-weight:800;color:#0f2440;line-height:1.1}.cal h2 small{display:block;font-size:11px;letter-spacing:2px;color:#0b5cab;font-weight:800;margin-bottom:3px}
+  .cal .fotos{display:flex;gap:12px;justify-content:center;margin:14px 0}.cal .fotos img{width:calc(50% - 6px);max-width:330px;border-radius:14px;box-shadow:0 5px 16px rgba(15,36,64,.25)}
+  .cal .cuerpo{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;border-radius:14px;padding:16px;box-shadow:0 3px 12px rgba(15,36,64,.1)}
+  @media(max-width:640px){.cal .cuerpo{grid-template-columns:1fr}}
+  .cal .ev{display:flex;gap:10px;align-items:center;margin-bottom:9px;font-size:14px;color:#0f2440;font-weight:700}.cal .ev small{display:block;font-weight:600;font-size:11px}
+  .cal .n{flex:none;min-width:44px;text-align:center;color:#fff;border-radius:8px;padding:5px 6px;font-size:13px;font-weight:800}
+  .cal .f{background:#d6283b}.cal .c{background:#2563c9}.cal .r{background:#2e9e44}
+  .cal small.f,.cal small.c,.cal small.r{background:none}.cal small.f{color:#d6283b}.cal small.c{color:#2563c9}.cal small.r{color:#2e9e44}
+  .cal .gr{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:13px;text-align:center;align-content:start}
+  .cal .gr b{font-size:10px;color:#64748b;padding-bottom:2px}.cal .gr span{background:#eef2f7;border-radius:6px;padding:6px 0;font-weight:700;color:#0f2440}
+  .cal .gr span.fd{color:#94a3b8}.cal .gr span.f,.cal .gr span.c,.cal .gr span.r{color:#fff}.cal .gr span.f{background:#d6283b}.cal .gr span.c{background:#2563c9}.cal .gr span.r{background:#2e9e44}.cal .gr span.hoy{outline:3px solid #f97316}
+  .cal .gr i{display:block}
+  .cal .ley{grid-column:1/-1;font-size:11px;color:#475569;text-align:center;margin-top:4px}
   .preg{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:24px}
   .preg button{background:#fff;color:#0b5cab;border:0;border-radius:16px;padding:18px 28px;font-weight:800;font-size:20px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.3);min-width:290px;font-family:inherit}
   .preg button small{display:block;margin-top:4px;font-size:12px;color:#f97316;letter-spacing:1px;font-weight:800}
@@ -142,6 +171,15 @@
   .pq-vida p{margin-top:6px;font-size:14px;color:#1b365d}
   .pq-pie{margin-top:18px;background:#0b3d7a;color:#fff;border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
   @media(max-width:700px){.pq-pasos,.pq-vent{grid-template-columns:1fr}.pq-head h2{font-size:25px}.pq-vida h3{font-size:19px}.pq-vida{flex-direction:column;text-align:center}.preg button{min-width:0;width:100%}}
+  .carac{background:#fff;border-bottom:1px solid var(--linea);padding:16px 0}
+  .carac ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  .carac li{background:#f4f8fd;border:1px solid var(--linea);border-top:3px solid var(--azul);border-radius:10px;padding:10px 10px 11px;font-size:12px;color:var(--gris);text-align:center;line-height:1.35}
+  .carac li b{display:block;color:var(--tinta);font-size:13.5px;margin:3px 0 2px}
+  .carac li .ic{font-size:20px;line-height:1}
+  @media(max-width:900px){.carac ul{grid-template-columns:repeat(2,1fr)}.carac li:last-child{grid-column:1/-1}}
+  .coment{margin:34px auto 10px}
+  .coment h2{font-size:28px;font-weight:800;color:var(--tinta)}.coment .sub{color:var(--gris);font-size:14px;margin:4px 0 18px}
+  .coment img{display:block;width:100%;max-width:860px;height:auto;margin:0 auto;border-radius:16px;box-shadow:0 6px 22px rgba(15,36,64,.2)}
   .usos{margin:34px auto 10px}
   .usos h2{font-size:28px;font-weight:800;color:var(--tinta)}.usos .sub{color:var(--gris);font-size:14px;margin:4px 0 18px}
   .usos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,300px));gap:18px}
@@ -158,7 +196,7 @@
 <header>
   <div class="wrap top">
     <a href="#" class="brand"><img src="images/logo.jpg" alt="Smart Empaques · Empaque inteligente"></a>
-    <nav><a href="#" onclick="abrirFlyer('modalBen');return false">Beneficios</a><a href="#" onclick="abrirGuias();return false">📦 Guías</a><a href="#" onclick="abrirFlyer('modalApl');return false">Aplicaciones</a><a href="#catalogo">Catálogo</a><a href="#usos">Usos</a><a href="#contacto">Contacto</a><a href="autorizar.html">Autorizaciones</a></nav>
+    <nav><a href="#" onclick="abrirFlyer('modalBen');return false">Beneficios</a><a href="#" onclick="abrirGuias();return false">📦 Guías</a><a href="#" onclick="abrirFlyer('modalApl');return false">Aplicaciones</a><a href="#catalogo">Catálogo</a><a href="#usos">Usos</a><a href="#" onclick="abrirFlyer('modalCom');return false">Comentarios</a><a href="#contacto">Contacto</a><a href="autorizar.html">Autorizaciones</a></nav>
   </div>
 </header>
 
@@ -166,6 +204,7 @@
   <div class="wrap" style="text-align:center">
     <h1 style="margin:0 auto">Esta información es para ti</h1>
     <p style="margin:10px auto 0">Toca una pregunta y mira el volante.</p>
+    <div class="mfila"><button class="masc" id="mascI" onclick="abrirCal()" hidden></button><div class="mcentro">
     <div class="preg">
       <button onclick="abrirFlyer('modalProb')"><span>¿Problemas con tus envases?</span><small>TOCA AQUÍ</small></button>
       <button onclick="abrirFlyer('modalPq')"><span>¿Por qué nuestro envase?</span><small>TOCA AQUÍ</small></button>
@@ -176,6 +215,22 @@
       <button onclick="abrirGuias()"><span>📦 Guías</span><small>RASTREA TU ENVÍO</small></button>
       <button onclick="abrirFlyer('modalApl')"><span>Aplicaciones de nuestros envases</span><small>TOCA AQUÍ</small></button>
     </div>
+    <div class="preg" style="margin-top:16px">
+      <button onclick="abrirFlyer('modalCom')"><span>⭐ Lo que dicen nuestros clientes</span><small>TOCA AQUÍ</small></button>
+    </div>
+    </div><button class="masc" id="mascD" onclick="abrirCal()" hidden></button></div>
+  </div>
+</section>
+
+<section class="carac" id="caracteristicas">
+  <div class="wrap">
+    <ul>
+      <li><span class="ic">🔒</span><b>Cierre de doble acción</b>Sin fugas de líquidos ni aire.</li>
+      <li><span class="ic">🛡️</span><b>Precinto de seguridad</b>Evidencia de apertura: inviolable.</li>
+      <li><span class="ic">♻</span><b>Material grado alimenticio</b>Polipropileno virgen, libre de BPA.</li>
+      <li><span class="ic">💪</span><b>Estructura reforzada</b>Resiste impacto y carga vertical.</li>
+      <li><span class="ic">🌡️</span><b>Alta barrera térmica y de gases</b>Conserva la frescura más tiempo.</li>
+    </ul>
   </div>
 </section>
 
@@ -197,9 +252,14 @@
   <p class="sub">Así llegan a la mesa los productos de nuestros clientes.</p>
   <div class="usos-grid">
     <div class="uso"><img src="images/uso-panal-miel.jpg" alt="Miel en panal de abejas Samaná en tarrina rectangular con tapa transparente" loading="lazy"><div><b>Miel en panal</b><span>Tarrina rectangular con tapa hermética · Samaná</span></div></div>
+    <div class="uso"><img src="images/uso-yogurt-griego-fresa.jpg" alt="Yogurt griego de fresa de un cliente en tarrinas blancas con tapa hermética, tres tamaños" loading="lazy"><div><b>Yogurt griego con fresa</b><span>Tarrinas blancas en tres tamaños, con etiqueta del cliente</span></div></div>
     <div class="uso pide"><div><b>¿Tu producto va en nuestros envases?</b><span>Mándanos tu foto y la ponemos aquí.</span><a href="https://wa.me/573124124034?text=Hola%2C%20quiero%20enviarles%20la%20foto%20de%20mi%20producto%20en%20sus%20envases" target="_blank" rel="noopener">💬 Enviar mi foto por WhatsApp</a></div></div>
   </div>
 </section>
+
+<div class="modal" id="modalCom"><div class="mbox flyer"><button class="cierra" onclick="cerrarFlyer('modalCom')" aria-label="Cerrar">✕</button><img src="images/comentarios-clientes.jpg" alt="Lo que dicen nuestros clientes, mensajes reales por WhatsApp: me gusta el sellado completamente, es perfecto; me encantaron los envases, era lo que estaba buscando; excelente material; buenos envases de verdad, pronto estaremos haciéndoles nuevos pedidos; me encantaron, son hermosos." loading="lazy" style="display:block;width:100%;height:auto"></div></div>
+
+<div class="modal" id="modalCal"><div class="mbox flyer"><button class="cierra" onclick="cerrarFlyer('modalCal')" aria-label="Cerrar">✕</button><div id="calBox"></div></div></div>
 
 <div class="modal" id="modal"><div class="mbox">
   <h2>Fichas técnicas y planos de etiquetas</h2>
@@ -233,28 +293,7 @@
 
 <div class="modal" id="modalInv"><div class="mbox flyer"><button class="cierra" onclick="cerrarFlyer('modalInv')" aria-label="Cerrar">✕</button><img src="images/volante-inventario-v2.jpg" alt="Inventario listo, tu producción no para. Disponibilidad inmediata en Colombia. Sin envase, tu línea se detiene. Con nosotros nunca te falta envase: stock en Colombia, índice de cobertura vigilado, respaldo en temporadas. Desde 115 ml hasta 1.5 L, 15 tamaños. Asegura tu inventario hoy: 312 412 4034" style="display:block;width:100%;height:auto"></div></div>
 
-<div class="modal" id="modalPq"><div class="mbox flyer"><button class="cierra" onclick="cerrarFlyer('modalPq')" aria-label="Cerrar">✕</button>
-<section class="porque">
-  <div class="pq-head"><div class="wrap"><h2>¿Por qué nuestro envase?</h2><small>FICHA TÉCNICA · VENTAJAS DEL PRODUCTO</small></div></div>
-  <div class="wrap">
-    <div class="pq-t">Apertura inviolable en 2 pasos</div>
-    <div class="pq-pasos">
-      <div class="pq-paso"><b class="n">PASO 1</b><span><b>Retire</b> el precinto de seguridad</span></div>
-      <div class="pq-paso"><b class="n">PASO 2</b><span><b>Abra</b> la tapa hermética</span></div>
-    </div>
-    <div class="pq-t">5 ventajas técnicas</div>
-    <div class="pq-vent">
-      <div class="pq-v"><div class="ic">🔒</div><div><h3>1. Cierre de doble acción</h3><p>Cierre mecánico reforzado. Sin fugas de líquidos ni aire.<i>(Hermeticidad certificada).</i></p></div></div>
-      <div class="pq-v"><div class="ic">🛡️</div><div><h3>2. Precinto de seguridad</h3><p>Evidencia de apertura para protección de contenidos.<i>(Inviolable · Tamper Evident).</i></p></div></div>
-      <div class="pq-v"><div class="ic">⛶</div><div><h3>4. Estructura reforzada</h3><p>Paredes extra resistentes. Excelente rigidez y durabilidad.<i>(Resistencia al impacto y carga vertical).</i></p></div></div>
-      <div class="pq-v"><div class="ic">≛</div><div><h3>5. Alta barrera térmica y de gases</h3><p>Barrera contra el oxígeno superior. Conserva la frescura natural del producto por más tiempo.</p></div></div>
-      <div class="pq-v ancho"><div class="ic">♻</div><div><h3>3. Material grado alimenticio</h3><p>Polipropileno virgen de alta pureza. Libre de BPA y ftalatos. <i style="display:inline">(Apto para contacto directo con alimentos).</i></p></div><div class="bpa">BPA<br>FREE</div></div>
-    </div>
-    <div class="pq-vida"><div class="ic">⏱</div><div><h3>Nuestra hermeticidad <em>aumenta la vida útil</em> de tu producto</h3><p>Cierre hermético + alta barrera de gases: tus productos se conservan frescos por mucho más tiempo.</p></div></div>
-    <div class="pq-pie"><span><b>Smart Empaques</b> · Envases plásticos grado alimenticio</span><span>Directo de fábrica · <b>312 412 4034</b></span></div>
-  </div>
-</section>
-</div></div>
+<div class="modal" id="modalPq"><div class="mbox flyer"><button class="cierra" onclick="cerrarFlyer('modalPq')" aria-label="Cerrar">✕</button><img src="images/caracteristicas-envase.jpg" alt="¿Por qué nuestro envase? Apertura inviolable en 2 pasos: retire el precinto de seguridad y abra la tapa hermética. 5 ventajas técnicas: cierre de doble acción sin fugas, precinto de seguridad inviolable, material grado alimenticio libre de BPA y ftalatos, estructura reforzada y alta barrera térmica y de gases. Nuestra hermeticidad aumenta la vida útil de tu producto. Directo de fábrica, 312 412 4034." loading="lazy" style="display:block;width:100%;height:auto"></div></div>
 
 <div class="barra" id="barra"><div id="barraTxt" style="font-size:14px"></div><button onclick="abrirPedido()">Ver pedido y cotizar</button></div>
 
@@ -447,6 +486,59 @@ function abrir(){
   document.getElementById('fIntro').style.display=pend?'none':'block'; document.getElementById('formBox').style.display=pend?'none':'block'; document.getElementById('okBox').style.display=pend?'block':'none'; document.getElementById('modal').classList.add('on');
 }
 function abrirFlyer(id){ document.getElementById(id).classList.add('on'); }
+/* ===== Calendario Smart: la mascota del mes a los lados de los botones; al tocarla se abre el calendario.
+   El cambio es automático: el ÚLTIMO día de cada mes ya se muestra el mes siguiente.
+   CAL_IMG[mes] = [archivo, título, último día en que aplica]. Se muestran hasta 2 (las próximas fechas). */
+const CAL_MES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const CAL_IMG=[
+ [['ene-feliz-2027','Feliz año',6],['ene-regreso-a-clases','Regreso a clases',31]],
+ [['feb-san-valentin','San Valentín',28]],
+ [['mar-dia-de-la-mujer','Día de la Mujer',8],['mar-semana-santa','Semana Santa',31]],
+ [['abr-dia-del-nino','Día del Niño',30]],
+ [['may-dia-de-la-madre','Día de la Madre',31]],
+ [['jun-dia-del-padre','Día del Padre',30]],
+ [['prod-queso-de-bufala','Queso de búfala',31]],
+ [['prod-guacamole','Guacamole',31]],
+ [['prod-yogurt-griego','Yogurt griego',30]],
+ [['prod-yogurt-griego-2','Yogurt griego',31]],
+ [['nov-black-friday','Black Friday',30]],
+ [['dic-navidad','Navidad',31]]
+];
+/* [día inicial, día final, nombre, tipo]  f=festivo  c=fecha comercial  r=fiesta regional  (fechas de 2027) */
+const CAL_EV=[
+ [[1,1,'Año Nuevo','f'],[1,6,'Carnaval de Riosucio, Caldas','r'],[2,7,'Carnaval de Negros y Blancos, Pasto','r'],[3,10,'Feria de Manizales','r'],[11,11,'Reyes Magos','f'],[16,16,'Lectura del Bando, Barranquilla','r'],[25,25,'Regreso a clases','c']],
+ [[6,9,'Carnaval de Barranquilla','r'],[14,14,'San Valentín','c']],
+ [[8,8,'Día de la Mujer','c'],[22,22,'San José','f'],[25,25,'Jueves Santo','f'],[26,26,'Viernes Santo','f'],[28,28,'Domingo de Resurrección','c']],
+ [[22,22,'Día de la Tierra','c'],[24,24,'Día del Niño','c'],[26,26,'Día de la Secretaria','c'],[28,30,'Festival de la Leyenda Vallenata, Valledupar','r']],
+ [[1,1,'Día del Trabajo','f'],[9,9,'Día de la Madre','c'],[10,10,'Ascensión del Señor','f'],[17,17,'Día del Reciclaje','c'],[31,31,'Corpus Christi','f']],
+ [[5,5,'Día del Medio Ambiente','c'],[7,7,'Sagrado Corazón','f'],[20,20,'Día del Padre','c'],[25,30,'San Pedro y Festival del Bambuco, Neiva','r'],[25,25,'Arranca la temporada de helados','c'],[30,30,'Pago de prima','c']],
+ [[5,5,'San Pedro y San Pablo','f'],[12,12,'Virgen de Chiquinquirá','f'],[20,20,'Día de la Independencia','f'],[30,31,'Feria de las Flores, Medellín','r']],
+ [[6,6,'Cumpleaños de Bogotá','r'],[7,7,'Batalla de Boyacá','f'],[8,8,'Desfile de Silleteros, Medellín','r'],[11,16,'Festival Petronio Álvarez, Cali','r'],[16,16,'Asunción de la Virgen','f']],
+ [[18,18,'Amor y Amistad','c'],[20,30,'Fiestas de San Pacho, Quibdó','r']],
+ [[16,16,'Día Mundial de la Alimentación','c'],[18,18,'Diversidad Étnica y Cultural','f'],[31,31,'Halloween','c']],
+ [[1,1,'Todos los Santos','f'],[15,15,'Independencia de Cartagena','f'],[26,26,'Black Friday','c'],[29,29,'Cyber Monday','c']],
+ [[7,7,'Día de las Velitas','c'],[8,8,'Inmaculada Concepción','f'],[16,24,'Novenas de aguinaldos','c'],[20,20,'Pago de prima','c'],[25,25,'Navidad','f'],[25,30,'Feria de Cali','r'],[31,31,'Fin de año','c']]
+];
+function calHoy(){ // el último día del mes ya cuenta como el mes siguiente
+  const h=new Date(), ult=new Date(h.getFullYear(),h.getMonth()+1,0).getDate();
+  if(h.getDate()===ult){ const s=new Date(h.getFullYear(),h.getMonth()+1,1); return {a:s.getFullYear(),m:s.getMonth(),d:0}; }
+  return {a:h.getFullYear(),m:h.getMonth(),d:h.getDate()};
+}
+function calFotos(){ const c=calHoy(), t=CAL_IMG[c.m]; let v=t.filter(x=>x[2]>=c.d).slice(0,2); if(v.length<2&&t.length>v.length){ v=t.slice(-2); } return v; }
+function calPinta(){
+  const v=calFotos(), I=document.getElementById('mascI'), D=document.getElementById('mascD'); if(!I||!D) return;
+  const pon=(b,x)=>{ if(!x){ b.hidden=true; return; } b.hidden=false; b.innerHTML='<img src="images/cal/'+x[0]+'.jpg" alt="Mascota Smart: '+x[1]+'"><span>📅 Ver calendario</span>'; };
+  pon(I,v[0]); pon(D,v[1]);
+}
+function abrirCal(){
+  const c=calHoy(), v=calFotos(), ev=CAL_EV[c.m], dias=new Date(c.a,c.m+1,0).getDate(), ini=(new Date(c.a,c.m,1).getDay()+6)%7, T={f:'Festivo',c:'Fecha comercial',r:'Fiesta regional'}, P={r:1,c:2,f:3};
+  const tipo={}; ev.forEach(e=>{ for(let d=e[0];d<=e[1];d++) if(!tipo[d]||P[e[3]]>P[tipo[d]]) tipo[d]=e[3]; });
+  let g=['LU','MA','MI','JU','VI','SÁ','DO'].map(x=>'<b>'+x+'</b>').join('')+'<i></i>'.repeat(ini);
+  for(let d=1;d<=dias;d++){ const fd=(ini+d-1)%7>4; g+='<span class="'+(tipo[d]||(fd?'fd':''))+(d===c.d?' hoy':'')+'">'+d+'</span>'; }
+  document.getElementById('calBox').innerHTML='<div class="cal"><h2><small>CALENDARIO SMART</small>'+CAL_MES[c.m]+' '+c.a+'</h2><div class="fotos">'+v.map(x=>'<img src="images/cal/'+x[0]+'.jpg" alt="'+x[1]+'">').join('')+'</div><div class="cuerpo"><div>'+ev.map(e=>'<div class="ev"><span class="n '+e[3]+'">'+e[0]+(e[1]>e[0]?'–'+e[1]:'')+'</span><span>'+e[2]+'<small class="'+e[3]+'">'+T[e[3]]+'</small></span></div>').join('')+'</div><div class="gr">'+g+'<div class="ley">🟥 Festivo · 🟦 Fecha comercial · 🟩 Fiesta regional</div></div></div></div>';
+  abrirFlyer('modalCal');
+}
+calPinta();
 function cerrarFlyer(id){ document.getElementById(id).classList.remove('on'); }
 document.addEventListener('click',e=>{ if(e.target.classList&&e.target.classList.contains('modal')&&(e.target.id==='modalProb'||e.target.id==='modalPq'||e.target.id==='modalInv'||e.target.id==='modalApl'||e.target.id==='modalBen')) e.target.classList.remove('on'); });
 function cerrar(){ document.getElementById('modal').classList.remove('on'); }
